@@ -48,3 +48,17 @@ data.
    If `.git/info/denylist` doesn't exist, ask the maintainer for the terms instead of guessing.
 3. If something real was already pushed, say so and stop: removing it from history means rewriting
    it (`git filter-repo`) and force-pushing, which only the maintainer decides.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in this repo's GitHub Issues, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
